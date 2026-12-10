@@ -1,0 +1,8 @@
+{
+  "name": "devops-project-3-cicd",
+  "version": "1.0.0",
+  "description": "CI/CD Pipeline using GitHub Actions",
+  "scripts": {
+    "test": "node -e \"const fs=require('fs'); const h=fs.readFileSync('index.html','utf8'); if(!h.includes('<title>') || !fs.existsSync('style.css') || !fs.existsSync('script.js')) process.exit(1); console.log('Project tests passed!')\""
+  }
+}
